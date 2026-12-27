@@ -1,8 +1,10 @@
 # ClientLens
 
-Sales reps lose the agenda, fumble objections and forget follow-ups on calls, so ClientLens is an open-source Chrome sidebar that drafts pitches from your own knowledge base and coaches you live in Google Meet. Use the hosted backend, or self-host it on your own LLM keys.
+Sales reps lose the agenda, fumble objections and forget follow-ups on calls. ClientLens is an open-source Chrome sidebar that drafts pitches from your own knowledge base and coaches you live in Google Meet. Use the hosted backend, or self-host it on your own LLM keys.
 
 **Demo site:** https://clientlens-ai.vercel.app/
+
+<img src="docs/demo.gif" alt="ClientLens sidebar with sample data: weekly insights, all calls, pitch setup and the knowledge base." width="380" />
 
 ## Watch
 
@@ -25,8 +27,6 @@ Sales reps lose the agenda, fumble objections and forget follow-ups on calls, so
 - There's no email step to sign up. Password reset isn't available yet, so keep your password somewhere safe.
 - The AI runs on a free-tier key with a small daily quota, so it can say it is busy or used up for today. Try again later if you see that.
 - **Needs setup:** export to Google Slides and Docs (needs a Google OAuth client ID) and live coaching in Google Meet (needs a Deepgram key).
-
-<img src="docs/demo.gif" alt="ClientLens sidebar with sample data: weekly insights, all calls, pitch setup and the knowledge base." width="380" />
 
 > [!NOTE]
 > **Tests: the fact check that guards every pitch**
